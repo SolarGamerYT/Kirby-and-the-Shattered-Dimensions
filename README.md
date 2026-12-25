@@ -24,6 +24,11 @@ Esta fue la primera versión del mod, creada originalmente en el año **2023**. 
 
 <img width="1920" height="1080" alt="2026-12-24_17 19 48" src="https://github.com/user-attachments/assets/b0e96425-4a47-40c1-8d41-f616a5162656" />
 
+### Requisitos
+* **Minecraft Java Edition:** 1.16.5
+* **Forge:** 1.16.5
+* **GeckoLib 3** (se recomienda la última versión disponible para 1.16.5)
+
 ### Estado del proyecto
 * Versión archivada sin soporte ni correcciones futuras.
 ---
@@ -46,6 +51,11 @@ This was the very first version of the mod, originally created in **2023**. At t
   * **Spear**.
 
 <img width="1920" height="1080" alt="2026-12-24_17 21 41_2" src="https://github.com/user-attachments/assets/99fc0cce-90ac-4447-8375-5e7475b6bc88" />
+
+### Requirements
+* **Minecraft Java Edition:** 1.16.5
+* **Forge:** 1.16.5
+* **GeckoLib 3** (latest available version for 1.16.5 recommended)
 
 ### Project Status
 * Archived legacy build with no further updates or support.
