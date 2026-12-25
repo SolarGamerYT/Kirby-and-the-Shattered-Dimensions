@@ -16,7 +16,9 @@ Esta fue la primera versión del mod, creada originalmente en el año **2023**. 
   * **Casa de Kirby** (*Kirby's House*).
 * **Bloques y entorno:**
   * Un bloque de **césped** personalizado.
+  * Un bloque de **tierra**
   * Un **árbol** personalizado.
+  * **flores**
 * **Ítems y armas:**
   * **Paleta de invencibilidad** (*Invincibility Candy*) — Curiosidad histórica: no otorgaba invencibilidad.
   * **Martillo del Rey Dedede** (*King Dedede's Hammer*).
@@ -44,7 +46,9 @@ This was the very first version of the mod, originally created in **2023**. At t
   * **Kirby's House**.
 * **Blocks & Environment:**
   * Custom **grass block**.
+  * Custom **dirt block**
   * Custom **tree**.
+  * Flowers
 * **Items & Weapons:**
   * **Invincibility Candy** — Historical quirk: it did not actually make you invincible.
   * **King Dedede's Hammer**.
