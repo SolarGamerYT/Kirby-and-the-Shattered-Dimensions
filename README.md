@@ -48,7 +48,7 @@ This was the very first version of the mod, originally created in **2023**. At t
   * Custom **grass block**.
   * Custom **dirt block**
   * Custom **tree**.
-  * Flowers
+  * **Flowers**
 * **Items & Weapons:**
   * **Invincibility Candy** — Historical quirk: it did not actually make you invincible.
   * **King Dedede's Hammer**.
